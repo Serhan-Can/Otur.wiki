@@ -3,8 +3,8 @@ Hello everyone I am Uygar this week I have started implementing the source code 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Doğa Elif Konuk Personal Log
 
-Week of 28 March-3 April: Research is made for UI Design. User Interface for Otur was designed and a Powerpoint presentation was made for each screens. The UI Design was presented in class. Explanatory sitemaps for 2 different types of users (Student and Landlord) was prepared and added to UI Design Report (version 1). The report is prepared with other teammates.
+Week of 28 March-3 April: Research was made for UI Design. User Interface for Otur was designed and a Powerpoint presentation was made for each screens. The UI Design was presented in class. Explanatory sitemaps for 2 different types of users (Student and Landlord) were prepared and added to UI Design Report (version 1). The report was prepared with other teammates.
 
-Week of 4-10 April: Based on the feedback from the TA, the UI Design Report is rearranged with other teammates. 
+Week of 4-10 April: Based on the feedback from the TA, the UI Design Report was rearranged and UI Design Report (version 2) was prepared with other teammates. 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
