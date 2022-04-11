@@ -1,0 +1,1 @@
+Hi guys this is the place you can enter your personal logs.
