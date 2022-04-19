@@ -1,1 +1,1 @@
-Hi, I am Adil. This week I helped revising UI report and started my research on databases. I researched what are they used for and what do I need to know in order to use them.
+.
