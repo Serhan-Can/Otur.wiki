@@ -7,6 +7,8 @@ Week of 28 March-3 April: Research was made for UI Design. User Interface for Ot
 
 Week of 4-10 April: Based on the feedback from the TA, the UI Design Report was rearranged and UI Design Report (version 2) was prepared with other teammates. 
 
+This week I started the implementation of UI with Serhan. We created 2 different screens and connected them to each other.
+
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Hi! I am Serhan and this week I opened this repository, helped revise the UI stage report, and did some research about android studio GUI. 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
