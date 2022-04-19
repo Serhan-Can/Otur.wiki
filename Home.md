@@ -14,3 +14,6 @@ Hi! I am Serhan and this week Doğa and I started implementing GUI. We made 2 sa
 ----------------------------------------------------------------------------------------------------------------------------------------------
 Hi, I am Adil. This week I helped revise the UI report and started my research on databases. I researched what are they used for and what I need to know in order to use them.
 ----------------------------------------------------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------------------------------------------
+Hi , Uygar again. This week I have continued source code implementation with my teammate Berkay.
