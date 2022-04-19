@@ -9,3 +9,6 @@ Week of 4-10 April: Based on the feedback from the TA, the UI Design Report was 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Hi! I am Serhan and this week I opened this repository, helped revise the UI stage report, and did some research about android studio GUI. 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+Hi! I am Serhan and this week Doğa and I started implementing GUI. We made 2 sample screens and we linked those screens with buttons.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
