@@ -16,6 +16,7 @@ Hi! I am Serhan and this week Doğa and I started implementing GUI. We made 2 sa
 ----------------------------------------------------------------------------------------------------------------------------------------------
 Hi, I am Adil. This week I helped revise the UI report and started my research on databases. I researched what are they used for and what I need to know in order to use them.
 ----------------------------------------------------------------------------------------------------------------------------------------------
+Hi, I'm Adil. This week I learned how to open an online database on firebase and I learned how to send data to the database. I have created a demo "user" class in order to learn how to send and retrieve data on the database. I also tried a few implementations on Android studio
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 Hi , Uygar again. This week I have continued source code implementation with my teammate Berkay.
