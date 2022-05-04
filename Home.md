@@ -11,6 +11,7 @@ Week of 11-17 April: I started the implementation of UI with Serhan. We created 
 
 Week of 18-24 April: Serhan and I divided GUI into parts and started the parts we undertake. I did some research about GUI design in Android Studio. I have designed 5 different screens so far including the Login and  Sign Up screens for the application. I also contributed to the Detailed Design Report (v1).
 
+
 Week of 25 April-1 May: I continued the implementation of GUI. My Profile and Change Password screens for both users(Student and Landlord) is made and connected to the screens which were implemented in the previous weeks. I also started to implement other screens I undertake included in the profiles such as Current Accommodations For Rent or Current Rent Requests. 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -24,3 +25,5 @@ Hi, I'm Adil. This week I learned how to open an online database on firebase and
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 Hi , Uygar again. This week I have continued source code implementation with my teammate Berkay.
+----------------------------------------------------------------------------------------------------------------------------------------
+Hi, its Uygar in the past week I have helped my teammate Adil on some database problems and I have continued working on how to connect Gui-Database-Source Code-Google Maps Api
