@@ -27,3 +27,5 @@ Hi, I'm Adil. This week I learned how to open an online database on firebase and
 Hi , Uygar again. This week I have continued source code implementation with my teammate Berkay.
 ----------------------------------------------------------------------------------------------------------------------------------------
 Hi, its Uygar in the past week I have helped my teammate Adil on some database problems and I have continued working on how to connect Gui-Database-Source Code-Google Maps Api
+----------------------------------------------------------------------------------------------------------------------------------------
+Hello, it is Uygar again this week I have continued merging the source code with database and gui. Thanks have a nice week.
