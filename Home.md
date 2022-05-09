@@ -29,3 +29,9 @@ Hi , Uygar again. This week I have continued source code implementation with my 
 Hi, its Uygar in the past week I have helped my teammate Adil on some database problems and I have continued working on how to connect Gui-Database-Source Code-Google Maps Api
 ----------------------------------------------------------------------------------------------------------------------------------------
 Hello, it is Uygar again this week I have continued merging the source code with database and gui. Thanks have a nice week.
+----------------------------------------------------------------------------------------------------------------------------------------
+Hi, it is Adil this week I opened our online database and started writing data on it.
+----------------------------------------------------------------------------------------------------------------------------------------
+Hi, it is Adil this week I started learning how to read data from the database, and I encountered a problem that I couldn't retrieve objects directly from the database.
+----------------------------------------------------------------------------------------------------------------------------------------
+Hi it is Adil this week I implemented our methods into the database. Our application can upload data and retrieve it from the database.
