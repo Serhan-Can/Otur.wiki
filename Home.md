@@ -14,6 +14,8 @@ Week of 18-24 April: Serhan and I divided GUI into parts and started the parts w
 
 Week of 25 April-1 May: I continued the implementation of GUI. My Profile and Change Password screens for both users(Student and Landlord) is made and connected to the screens which were implemented in the previous weeks. I also started to implement other screens I undertake included in the profiles such as Current Accommodations For Rent or Current Rent Requests. 
 
+Week of 2-8 May: I finished my part with the implementation of GUI. My teammate Serhan and I connected the screens we had made individually into a whole and came to the last stage of preparing GUI for the application. 
+
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Hi! I am Serhan and this week I opened this repository, helped revise the UI stage report, and did some research about android studio GUI. 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
