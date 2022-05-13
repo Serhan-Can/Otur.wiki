@@ -38,6 +38,8 @@ Hi, it is Adil this week I started learning how to read data from the database, 
 ----------------------------------------------------------------------------------------------------------------------------------------
 Hi it is Adil this week I implemented our methods into the database. Our application can upload data and retrieve it from the database.
 ----------------------------------------------------------------------------------------------------------------------------------------
+Hi it's Uygar this was the final week of our project together we have done the implementation and the detailed design report v2 and we did our presentation. We are at the end.
+-----------------------------------------------------------------------------------------------------------------------------------------
 Berkay Ayçiçek Personal Log
 
 Week of 28 March-3 April: Hi! This week I made some research on youtube to understand how to create a program. Then, I and my teammates talked about our GUI and we created a presentation for the lab session.
@@ -51,3 +53,4 @@ Week of 18-24 April: Hi! This week I changed some classes which are Adress and C
 Week of 25-1 May: Hi! This week I implemented filter methods for the dormitory and then improved with Uygar. 
 
 Week of 2-8. May: Hi! This week I was done with my part. We (all teammates) started to combine the codes. It was a very hard time for me to combine codes since it was too complicated. Sometimes it was working, sometimes not.
+
