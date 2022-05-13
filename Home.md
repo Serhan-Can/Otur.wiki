@@ -57,4 +57,4 @@ Week of 2-8. May: Hi! This week I was done with my part. We (all teammates) star
 Last week: Hi! This week we met as full teammates and then tried to combine the codes again. We met with some database problems. Therefore I and my friends decided to omit some classes because of database problems. Then we prepared for presentation and demo of the project. Finally, I completed the peer grade according to the whole project process and sent it.
 
 --------------------------------------------------------------------------------------------------------------------------------------------
-Hi its Adil this week I finished all work with the database and I helped my teammates for connecting the source code with the GUI.
+Hi its Adil this week I finished all work with the database and I helped my teammates for connecting the source code with the GUI. My total work over the project took approximately ≈ 40 hours.
