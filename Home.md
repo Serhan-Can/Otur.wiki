@@ -54,5 +54,7 @@ Week of 25-1 May: Hi! This week I implemented filter methods for the dormitory a
 
 Week of 2-8. May: Hi! This week I was done with my part. We (all teammates) started to combine the codes. It was a very hard time for me to combine codes since it was too complicated. Sometimes it was working, sometimes not.
 
+Last week: Hi! This week we met as full teammates and then tried to combine the codes again. We met with some database problems. Therefore I and my friends decided to omit some classes because of database problems. Then we prepared for presentation and demo of the project. Finally, I completed the peer grade according to the whole project process and sent it.
+
 --------------------------------------------------------------------------------------------------------------------------------------------
 Hi its Adil this week I finished all work with the database and I helped my teammates for connecting the source code with the GUI.
