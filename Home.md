@@ -58,3 +58,4 @@ Last week: Hi! This week we met as full teammates and then tried to combine the 
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 Hi its Adil this week I finished all work with the database and I helped my teammates for connecting the source code with the GUI. My total work over the project took approximately ≈ 40 hours.
+---------------------------------------------------------------------------------------------------------------------------------------------------------Hi! I am Serhan. In the week of May 8 - 15 I finished the GUI and connected the GUI to the source code.
